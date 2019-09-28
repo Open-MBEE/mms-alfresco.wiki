@@ -4,7 +4,7 @@
 
 ***
 
-Before migrating any AMP projects to ACS 6, I recommend to read the blog post about the Anatomy of an ACS 6 AMP module to understand the basics of an AMP project with ACS6.
+Before migrating any AMP projects to ACS 6, I recommend to read the blog post about the [Anatomy of an ACS 6 AMP project](https://alfresco-ext.jiveon.com/community/ecm/blog/2018/04/24/anatomy-of-an-acs-6-amp-project) to understand the basics of an AMP project with ACS6.
 
 This article is about modules for the ACS repository and does not cover Share. Although Share uses the same packaging format, extension modules for Share are fundamentally different and will be covered in new blog posts in the future.
 
