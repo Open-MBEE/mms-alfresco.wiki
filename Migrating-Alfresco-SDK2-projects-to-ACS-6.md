@@ -1,5 +1,8 @@
 
-Reproduced from a blog post created by stefankopf Alfresco Employee on Apr 24, 2018 (original [link](https://community.alfresco.com/community/ecm/blog/2018/04/24/migrating-alfresco-sdk2-projects-to-acs-6))
+>Reproduced from a blog post created by stefankopf Alfresco Employee on Apr 24, 2018 
+>(original [link](https://community.alfresco.com/community/ecm/blog/2018/04/24/migrating-alfresco-sdk2-projects-to-acs-6))
+
+***
 
 Before migrating any AMP projects to ACS 6, I recommend to read the blog post about the Anatomy of an ACS 6 AMP module to understand the basics of an AMP project with ACS6.
 
